@@ -1,0 +1,144 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>madni raza</title>
+    <style>
+        /* Add this inside your <style> tag */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f7f7f7;
+}
+
+nav {
+    background: #333;
+    padding: 10px 0;
+    position: inline;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav li {
+    margin: 0 20px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #ff9800;
+}
+
+section {
+    padding: 40px 0;
+    margin: 0 auto;
+    max-width: 800px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #222;
+}
+
+.project-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.project-img img {
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    margin-top: 10px;
+}
+
+ul {
+    padding-left: 0;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+    }
+    nav li {
+        margin: 10px 0;
+    }
+    section {
+        padding: 20px 10px;
+    }
+}
+    </style>
+</head>
+        <body>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <h1>madni raza</h1>
+    </section>
+
+    <section id="about">
+        <div style="text-align: center;">
+            <h2>About</h2>
+            <p>Hello! I'm Madni Raza, a passionate developer eager to learn and create amazing projects.</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div style="text-align: center;">
+            <h2>Skills</h2>
+            <ul style="display: inline-block; text-align: left;">
+                <li>HTML &amp; CSS</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>Problem Solving</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="project-grid">
+            <h2>Calculator</h2>
+            <div class="project-img">
+                <img src="https://images.pexels.com/photos/92905/pexels-photo-92905.jpeg" style="width: 200px;">
+            </div>
+        </div>
+        <div class="project-grid">
+            <h2>Weather App</h2>
+            <div class="project-img">
+                <img src="https://images.pexels.com/photos/28838323/pexels-photo-28838323.jpeg" style="width: 200px;">
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div style="text-align: center;">
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+            <p>Phone: 123-456-7890</p>
+            <p>Location: Your City, Country</p>
+        </div>
+    </section>
+</body>
+</html>
